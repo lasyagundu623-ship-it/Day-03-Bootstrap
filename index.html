@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BrightFlow by BrightPath Technologies is a SaaS platform that helps startup teams plan, track and ship projects faster. Explore features, pricing and customer stories.">
+  <title>BrightFlow | SaaS Landing Page by BrightPath Technologies</title>
+  <link rel="icon" href="assets/icons/code-icon.svg" type="image/svg+xml">
+
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <!-- Custom brand styles -->
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <!-- Launch alert (Alert component) -->
+  <div class="alert alert-warning alert-dismissible fade show launch-alert rounded-0 mb-0 text-center" role="alert">
+    <i class="bi bi-rocket-takeoff-fill me-1"></i>
+    <strong>Launch offer:</strong> Get 30% off your first 3 months when you sign up before 31 December.
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+        <img src="assets/icons/code-icon.svg" alt="" width="32" height="32">
+        BrightFlow
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#trialModal">Start free trial</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section text-white">
+      <div class="container py-5">
+        <div class="row align-items-center gy-5 gx-lg-5 py-lg-4">
+          <div class="col-lg-6 text-center text-lg-start">
+            <span class="badge rounded-pill text-bg-light mb-3"><i class="bi bi-stars text-warning"></i> New &middot; Version 2.0 is live</span>
+            <h1 class="display-4 fw-bold mb-3">Plan, track and ship projects faster</h1>
+            <p class="lead mb-4">BrightFlow is the SaaS workspace built by BrightPath Technologies for startup teams that want clear plans, happy clients and on-time launches.</p>
+            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+              <button type="button" class="btn btn-warning btn-lg px-4" data-bs-toggle="modal" data-bs-target="#trialModal">
+                <i class="bi bi-lightning-charge-fill"></i> Start free trial
+              </button>
+              <a href="#features" class="btn btn-outline-light btn-lg px-4">See features</a>
+            </div>
+            <p class="small mt-3 mb-0 text-white-50"><i class="bi bi-check-circle-fill"></i> No credit card required &nbsp; <i class="bi bi-check-circle-fill"></i> 14-day free trial</p>
+          </div>
+          <div class="col-lg-6">
+            <img src="assets/images/hero-banner.svg" class="img-fluid rounded-4 shadow-lg" alt="Illustration of a BrightFlow dashboard with code blocks">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-6">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-md-6 order-md-2">
+            <img src="assets/images/about-team.svg" class="img-fluid rounded-4 shadow" alt="Illustration of a collaborative product team">
+          </div>
+          <div class="col-md-6 order-md-1">
+            <p class="section-label">About us</p>
+            <h2 class="fw-bold mb-3">A product studio that loves startups</h2>
+            <p class="text-secondary">BrightPath Technologies was founded in 2024 to give young companies the same quality tools that large enterprises use. BrightFlow is our first SaaS product, shaped by feedback from more than 200 teams.</p>
+
+            <!-- Progress bars -->
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small fw-medium"><span>Customer satisfaction</span><span>98%</span></div>
+              <div class="progress" role="progressbar" aria-label="Customer satisfaction" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 98%"></div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small fw-medium"><span>On-time delivery</span><span>95%</span></div>
+              <div class="progress" role="progressbar" aria-label="On-time delivery" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-success" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="d-flex justify-content-between small fw-medium"><span>Platform uptime</span><span>99.9%</span></div>
+              <div class="progress" role="progressbar" aria-label="Platform uptime" aria-valuenow="99.9" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar progress-bar-striped bg-warning" style="width: 99.9%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-6 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="section-label">Services</p>
+          <h2 class="fw-bold">Everything your team needs</h2>
+          <p class="text-secondary mx-auto section-intro">From the first idea to the public launch, we support every stage of your product journey.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 hover-card text-center border-0 shadow-sm">
+              <div class="card-body p-4">
+                <div class="icon-circle mx-auto mb-3"><i class="bi bi-code-slash"></i></div>
+                <h3 class="h5 card-title">Web Development</h3>
+                <p class="card-text text-secondary">Responsive websites and web apps built with modern standards.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 hover-card text-center border-0 shadow-sm">
+              <div class="card-body p-4">
+                <div class="icon-circle mx-auto mb-3"><i class="bi bi-palette"></i></div>
+                <h3 class="h5 card-title">UI/UX Design</h3>
+                <p class="card-text text-secondary">Clean, intuitive interfaces designed around your users.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 hover-card text-center border-0 shadow-sm">
+              <div class="card-body p-4">
+                <div class="icon-circle mx-auto mb-3"><i class="bi bi-cloud-check"></i></div>
+                <h3 class="h5 card-title">Cloud Hosting</h3>
+                <p class="card-text text-secondary">Secure, scalable hosting with automatic backups.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100 hover-card text-center border-0 shadow-sm">
+              <div class="card-body p-4">
+                <div class="icon-circle mx-auto mb-3"><i class="bi bi-headset"></i></div>
+                <h3 class="h5 card-title">Technical Consulting</h3>
+                <p class="card-text text-secondary">Architecture reviews and roadmap planning for growing teams.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="py-6">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="section-label">Features</p>
+          <h2 class="fw-bold">Built for fast-moving teams</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="d-flex gap-3">
+              <div class="icon-circle flex-shrink-0"><i class="bi bi-kanban"></i></div>
+              <div>
+                <h3 class="h5">Visual boards <span class="badge text-bg-success align-middle">New</span></h3>
+                <p class="text-secondary mb-0">Drag and drop tasks across boards to see progress at a glance.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="d-flex gap-3">
+              <div class="icon-circle flex-shrink-0"><i class="bi bi-bell"></i></div>
+              <div>
+                <h3 class="h5">Smart reminders</h3>
+                <p class="text-secondary mb-0">Automatic nudges keep deadlines and approvals on track.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="d-flex gap-3">
+              <div class="icon-circle flex-shrink-0"><i class="bi bi-graph-up-arrow"></i></div>
+              <div>
+                <h3 class="h5">Live analytics</h3>
+                <p class="text-secondary mb-0">Real-time reports on team velocity and project health.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="d-flex gap-3">
+              <div class="icon-circle flex-shrink-0"><i class="bi bi-shield-lock"></i></div>
+              <div>
+                <h3 class="h5">Enterprise security</h3>
+                <p class="text-secondary mb-0">Encrypted data, role-based access and daily backups.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="d-flex gap-3">
+              <div class="icon-circle flex-shrink-0"><i class="bi bi-plug"></i></div>
+              <div>
+                <h3 class="h5">50+ integrations <span class="badge text-bg-primary align-middle">Popular</span></h3>
+                <p class="text-secondary mb-0">Connect Slack, GitHub, Google Drive and more in one click.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="d-flex gap-3">
+              <div class="icon-circle flex-shrink-0"><i class="bi bi-phone"></i></div>
+              <div>
+                <h3 class="h5">Works on every device</h3>
+                <p class="text-secondary mb-0">A fully responsive experience on phone, tablet and desktop.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="py-6 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="section-label">Pricing</p>
+          <h2 class="fw-bold">Simple, transparent plans</h2>
+          <p class="text-secondary mx-auto section-intro">Start free for 14 days. Upgrade, downgrade or cancel at any time.</p>
+        </div>
+        <div class="row g-4 justify-content-center align-items-stretch">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 hover-card text-center shadow-sm">
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 text-secondary">Starter</h3>
+                <p class="display-5 fw-bold mb-0">&#8377;0</p>
+                <p class="text-secondary small">per month</p>
+                <ul class="list-unstyled text-start flex-grow-1 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Up to 3 projects</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> 2 team members</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Basic reports</li>
+                  <li class="mb-2 text-muted"><i class="bi bi-x-circle"></i> Priority support</li>
+                </ul>
+                <button type="button" class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#trialModal">Get started</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 hover-card text-center border-primary border-2 shadow position-relative">
+              <span class="badge rounded-pill text-bg-primary position-absolute top-0 start-50 translate-middle px-3 py-2">Most popular</span>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 text-primary">Growth</h3>
+                <p class="display-5 fw-bold mb-0">&#8377;999</p>
+                <p class="text-secondary small">per month</p>
+                <ul class="list-unstyled text-start flex-grow-1 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Unlimited projects</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> 15 team members</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Advanced analytics</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Priority support</li>
+                </ul>
+                <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#trialModal">Start free trial</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 hover-card text-center shadow-sm">
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 text-secondary">Enterprise</h3>
+                <p class="display-5 fw-bold mb-0">&#8377;2,999</p>
+                <p class="text-secondary small">per month</p>
+                <ul class="list-unstyled text-start flex-grow-1 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Unlimited everything</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Single sign-on (SSO)</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Dedicated manager</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> 99.9% uptime SLA</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline-primary w-100">Contact sales</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (Carousel) -->
+    <section id="testimonials" class="py-6">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="section-label">Testimonials</p>
+          <h2 class="fw-bold">Loved by startup teams</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" role="region" aria-label="Customer testimonials">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <figure class="testimonial text-center px-3 px-md-5 mb-0">
+                    <img src="assets/images/avatar-1.svg" class="img-fluid rounded-circle mb-3 avatar" alt="Portrait of Priya Sharma" width="80" height="80">
+                    <blockquote class="blockquote">
+                      <p>&ldquo;BrightFlow replaced three different tools for us. Our sprint planning time dropped by half.&rdquo;</p>
+                    </blockquote>
+                    <figcaption class="text-secondary"><strong class="text-dark">Priya Sharma</strong>, Founder at LaunchPad</figcaption>
+                  </figure>
+                </div>
+                <div class="carousel-item">
+                  <figure class="testimonial text-center px-3 px-md-5 mb-0">
+                    <img src="assets/images/avatar-2.svg" class="img-fluid rounded-circle mb-3 avatar" alt="Portrait of Arjun Rao" width="80" height="80">
+                    <blockquote class="blockquote">
+                      <p>&ldquo;The visual boards are brilliant. Clients can see progress without asking for status updates.&rdquo;</p>
+                    </blockquote>
+                    <figcaption class="text-secondary"><strong class="text-dark">Arjun Rao</strong>, CTO at CodeNest</figcaption>
+                  </figure>
+                </div>
+                <div class="carousel-item">
+                  <figure class="testimonial text-center px-3 px-md-5 mb-0">
+                    <img src="assets/images/avatar-3.svg" class="img-fluid rounded-circle mb-3 avatar" alt="Portrait of Meera Iyer" width="80" height="80">
+                    <blockquote class="blockquote">
+                      <p>&ldquo;Setup took ten minutes and support replied within the hour. Highly recommended for small teams.&rdquo;</p>
+                    </blockquote>
+                    <figcaption class="text-secondary"><strong class="text-dark">Meera Iyer</strong>, Design Lead at Pixelry</figcaption>
+                  </figure>
+                </div>
+              </div>
+              <div class="carousel-indicators testimonial-indicators">
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ (Accordion) -->
+    <section id="faq" class="py-6 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="section-label">FAQ</p>
+          <h2 class="fw-bold">Frequently asked questions</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion shadow-sm" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Is there a free trial?</button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Yes. Every paid plan includes a 14-day free trial and no credit card is required to start.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Can I change my plan later?</button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Absolutely. You can upgrade, downgrade or cancel at any time from your account settings.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Is my data secure?</button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Your data is encrypted in transit and at rest, and we take automatic backups every day.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Do you offer discounts for students or NGOs?</button>
+                </h3>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Yes. Students, educators and registered non-profits get 50% off. Contact us with proof to claim it.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">How do I get support?</button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Use the contact form below or email us. Growth and Enterprise customers receive priority responses.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (Form) -->
+    <section id="contact" class="py-6">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="section-label">Contact</p>
+          <h2 class="fw-bold">Let&rsquo;s talk about your project</h2>
+          <p class="text-secondary mx-auto section-intro">Fill in the form and our team will reply within two business days.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-7">
+            <div id="formAlert" class="alert alert-success d-none" role="alert">
+              <i class="bi bi-check-circle-fill me-1"></i> Thank you! Your message has been sent. We will get back to you soon.
+            </div>
+            <form id="contactForm" class="card border-0 shadow-sm p-4 needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full name</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email address</label>
+                  <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone number</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+91 98765 43210" pattern="[+]?[0-9 ()\-]{7,20}" required>
+                  <div class="invalid-feedback">Please enter a valid phone number.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="topic" class="form-label">Subject</label>
+                  <select class="form-select" id="topic" required>
+                    <option value="" selected disabled>Select a topic</option>
+                    <option>Pricing</option>
+                    <option>Product demo</option>
+                    <option>Technical support</option>
+                    <option>Partnership</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose a topic.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your project" required></textarea>
+                  <div class="invalid-feedback">Please write a message.</div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agree" required>
+                    <label class="form-check-label" for="agree">I agree to be contacted about my enquiry.</label>
+                    <div class="invalid-feedback">Please accept before submitting.</div>
+                  </div>
+                </div>
+                <div class="col-12 d-flex flex-wrap gap-2">
+                  <button type="submit" class="btn btn-primary px-4">Send message</button>
+                  <button type="reset" class="btn btn-outline-secondary px-4">Reset</button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="col-lg-4">
+            <div class="card border-0 shadow-sm h-100 hover-card">
+              <div class="card-body p-4">
+                <h3 class="h5 mb-4">Contact details</h3>
+                <p class="d-flex gap-3"><i class="bi bi-geo-alt-fill text-primary fs-5"></i> Hyderabad, Telangana, India</p>
+                <p class="d-flex gap-3"><i class="bi bi-envelope-fill text-primary fs-5"></i> hello@brightpath.example</p>
+                <p class="d-flex gap-3"><i class="bi bi-telephone-fill text-primary fs-5"></i> +91 98765 43210</p>
+                <p class="d-flex gap-3 mb-0"><i class="bi bi-clock-fill text-primary fs-5"></i> Mon &ndash; Fri, 9:00 AM &ndash; 6:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <p class="h5 d-flex align-items-center gap-2"><img src="assets/icons/code-icon.svg" alt="" width="28" height="28"> BrightFlow</p>
+          <p class="text-white-50">A SaaS product by BrightPath Technologies. Helping startup teams plan, track and ship with confidence.</p>
+          <div class="d-flex gap-3 fs-5">
+            <a href="#home" class="text-white" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#home" class="text-white" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#home" class="text-white" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#home" class="text-white" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 offset-lg-1">
+          <h2 class="h6 text-uppercase">Quick links</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#pricing" class="footer-link">Pricing</a></li>
+            <li><a href="#faq" class="footer-link">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="h6 text-uppercase">Company</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#testimonials" class="footer-link">Testimonials</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4">
+      <p class="text-center text-white-50 small mb-0">&copy; 2026 BrightPath Technologies. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL: Free trial -->
+  <div class="modal fade" id="trialModal" tabindex="-1" role="dialog" aria-labelledby="trialModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="trialModalLabel">Start your 14-day free trial</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="trialForm" class="needs-validation" novalidate>
+          <div class="modal-body">
+            <p class="text-secondary">Create your free BrightFlow workspace. No credit card needed.</p>
+            <div class="mb-3">
+              <label for="trialEmail" class="form-label">Work email</label>
+              <input type="email" class="form-control" id="trialEmail" placeholder="name@company.com" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+            <div class="mb-3">
+              <label for="trialPlan" class="form-label">Choose a plan</label>
+              <select class="form-select" id="trialPlan">
+                <option>Starter</option>
+                <option selected>Growth</option>
+                <option>Enterprise</option>
+              </select>
+            </div>
+            <div id="trialAlert" class="alert alert-success d-none mb-0" role="alert">Your trial is ready! Check your email to continue.</div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Create workspace</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Bootstrap form validation for the contact form and the trial modal
+    document.querySelectorAll('.needs-validation').forEach(function (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+        form.classList.add('was-validated');
+        if (form.checkValidity()) {
+          var alertBox = form.id === 'contactForm'
+            ? document.getElementById('formAlert')
+            : document.getElementById('trialAlert');
+          alertBox.classList.remove('d-none');
+          form.reset();
+          form.classList.remove('was-validated');
+        }
+      });
+      form.addEventListener('reset', function () {
+        form.classList.remove('was-validated');
+      });
+    });
+  </script>
+</body>
+</html>

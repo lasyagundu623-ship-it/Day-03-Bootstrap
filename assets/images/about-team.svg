@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration of a small team working together">
+  <rect width="600" height="400" fill="#edf2f7"/>
+  <circle cx="200" cy="170" r="45" fill="#2b6cb0"/>
+  <rect x="160" y="225" width="80" height="110" rx="30" fill="#2b6cb0"/>
+  <circle cx="300" cy="150" r="45" fill="#38a169"/>
+  <rect x="260" y="205" width="80" height="130" rx="30" fill="#38a169"/>
+  <circle cx="400" cy="170" r="45" fill="#dd6b20"/>
+  <rect x="360" y="225" width="80" height="110" rx="30" fill="#dd6b20"/>
+</svg>
